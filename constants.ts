@@ -1,0 +1,43 @@
+import { ElementData, ElementCategory } from './types';
+
+export const ELEMENTS: ElementData[] = [
+  { number: 1, symbol: 'H', name: '氢', category: ElementCategory.Nonmetal, atomicMass: 1.008, cpkColor: '#FFFFFF' },
+  { number: 2, symbol: 'He', name: '氦', category: ElementCategory.NobleGas, atomicMass: 4.0026, cpkColor: '#D9FFFF' },
+  { number: 3, symbol: 'Li', name: '锂', category: ElementCategory.AlkaliMetal, atomicMass: 6.94, cpkColor: '#CC80FF' },
+  { number: 4, symbol: 'Be', name: '铍', category: ElementCategory.AlkalineEarthMetal, atomicMass: 9.0122, cpkColor: '#C2FF00' },
+  { number: 5, symbol: 'B', name: '硼', category: ElementCategory.Metalloid, atomicMass: 10.81, cpkColor: '#FFB5B5' },
+  { number: 6, symbol: 'C', name: '碳', category: ElementCategory.Nonmetal, atomicMass: 12.011, cpkColor: '#909090' },
+  { number: 7, symbol: 'N', name: '氮', category: ElementCategory.Nonmetal, atomicMass: 14.007, cpkColor: '#3050F8' },
+  { number: 8, symbol: 'O', name: '氧', category: ElementCategory.Nonmetal, atomicMass: 15.999, cpkColor: '#FF0D0D' },
+  { number: 9, symbol: 'F', name: '氟', category: ElementCategory.Halogen, atomicMass: 18.998, cpkColor: '#90E050' },
+  { number: 10, symbol: 'Ne', name: '氖', category: ElementCategory.NobleGas, atomicMass: 20.180, cpkColor: '#B3E3F5' },
+  { number: 11, symbol: 'Na', name: '钠', category: ElementCategory.AlkaliMetal, atomicMass: 22.990, cpkColor: '#AB5CF2' },
+  { number: 12, symbol: 'Mg', name: '镁', category: ElementCategory.AlkalineEarthMetal, atomicMass: 24.305, cpkColor: '#8AFF00' },
+  { number: 13, symbol: 'Al', name: '铝', category: ElementCategory.Metal, atomicMass: 26.982, cpkColor: '#BFA6A6' },
+  { number: 14, symbol: 'Si', name: '硅', category: ElementCategory.Metalloid, atomicMass: 28.085, cpkColor: '#F0C8A0' },
+  { number: 15, symbol: 'P', name: '磷', category: ElementCategory.Nonmetal, atomicMass: 30.974, cpkColor: '#FF8000' },
+  { number: 16, symbol: 'S', name: '硫', category: ElementCategory.Nonmetal, atomicMass: 32.06, cpkColor: '#FFFF30' },
+  { number: 17, symbol: 'Cl', name: '氯', category: ElementCategory.Halogen, atomicMass: 35.45, cpkColor: '#1FF01F' },
+  { number: 18, symbol: 'Ar', name: '氩', category: ElementCategory.NobleGas, atomicMass: 39.948, cpkColor: '#80D1E3' },
+  { number: 19, symbol: 'K', name: '钾', category: ElementCategory.AlkaliMetal, atomicMass: 39.098, cpkColor: '#8F40D4' },
+  { number: 20, symbol: 'Ca', name: '钙', category: ElementCategory.AlkalineEarthMetal, atomicMass: 40.078, cpkColor: '#3DFF00' },
+  { number: 26, symbol: 'Fe', name: '铁', category: ElementCategory.TransitionMetal, atomicMass: 55.845, cpkColor: '#E06633' },
+  { number: 29, symbol: 'Cu', name: '铜', category: ElementCategory.TransitionMetal, atomicMass: 63.546, cpkColor: '#C88033' },
+  { number: 35, symbol: 'Br', name: '溴', category: ElementCategory.Halogen, atomicMass: 79.904, cpkColor: '#A62929' },
+  { number: 47, symbol: 'Ag', name: '银', category: ElementCategory.TransitionMetal, atomicMass: 107.87, cpkColor: '#C0C0C0' },
+  { number: 53, symbol: 'I', name: '碘', category: ElementCategory.Halogen, atomicMass: 126.90, cpkColor: '#940094' },
+  { number: 79, symbol: 'Au', name: '金', category: ElementCategory.TransitionMetal, atomicMass: 196.97, cpkColor: '#FFD123' },
+];
+
+export const CATEGORY_COLORS: Record<ElementCategory, string> = {
+  [ElementCategory.Nonmetal]: 'bg-blue-500/20 border-blue-500 text-blue-200',
+  [ElementCategory.NobleGas]: 'bg-purple-500/20 border-purple-500 text-purple-200',
+  [ElementCategory.AlkaliMetal]: 'bg-red-500/20 border-red-500 text-red-200',
+  [ElementCategory.AlkalineEarthMetal]: 'bg-orange-500/20 border-orange-500 text-orange-200',
+  [ElementCategory.Metalloid]: 'bg-teal-500/20 border-teal-500 text-teal-200',
+  [ElementCategory.Halogen]: 'bg-green-500/20 border-green-500 text-green-200',
+  [ElementCategory.Metal]: 'bg-gray-500/20 border-gray-400 text-gray-200',
+  [ElementCategory.TransitionMetal]: 'bg-yellow-600/20 border-yellow-600 text-yellow-200',
+  [ElementCategory.Lanthanide]: 'bg-pink-500/20 border-pink-500 text-pink-200',
+  [ElementCategory.Actinide]: 'bg-pink-700/20 border-pink-700 text-pink-200',
+};

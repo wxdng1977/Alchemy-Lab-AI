@@ -1,0 +1,5 @@
+{
+  "name": "Alchemy Lab AI",
+  "description": "An interactive chemistry tutorial where users combine elements from the periodic table to create compounds, powered by Gemini AI for real-time reaction simulation.",
+  "requestFramePermissions": []
+}
